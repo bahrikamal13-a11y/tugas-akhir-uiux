@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pengajuan SIMAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { darkMode: "class" };</script>
+    <script src="../theme.js"></script>
+    <link rel="stylesheet" href="../tailwind-theme.css">
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+    <!-- ================= KODE BAGIAN HEADER ================= -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="form.html" class="logo">
+                <div class="logo-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="12" width="4" height="8" rx="1" fill="white"/>
+                        <rect x="10" y="7" width="4" height="13" rx="1" fill="white"/>
+                        <rect x="17" y="3" width="4" height="17" rx="1" fill="white"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">SIMAS</span>
+                    <span class="tagline">Sistem Informasi Manajemen Surat</span>
+                </div>
+            </a>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="form.html" class="nav-link">Beranda</a>
+                <a href="#formSurat" class="nav-link">Layanan</a>
+                <a href="form.html" class="nav-link active">Form Surat</a>
+                <a href="../carousel/index.html" class="nav-link">Carousel</a>
+                <a href="admin/index.php" class="nav-link">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= KODE BAGIAN BODY (FORM) ================= -->
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-badge">REGISTRASI SURAT</span>
+                <h1 class="page-title">Form Pengajuan SIMAS</h1>
+                <p class="page-subtitle">Pencatatan surat masuk dan surat keluar: lengkapi data pengirim, tujuan, perihal, dan unggah dokumen pendukung.</p>
+            </div>
+        </section>
+
+        <section class="form-section" id="formSurat">
+            <div class="container form-grid">
+
+                <div class="form-card">
+                                        
+                    <div class="card-head">
+                        <span class="step-badge">01</span>
+                        <div>
+                            <h2 class="card-heading">Data Surat</h2>
+                            <p class="card-sub">Kolom bertanda * wajib diisi</p>
+                        </div>
+                    </div>
+
+                    <form method="post" action="index.php" enctype="multipart/form-data" id="formSuratEl" novalidate>
+
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="jenis_id">Jenis Surat *</label>
+                                <select id="jenis_id" name="jenis_id" required>
+                                    <option value="">Pilih jenis surat</option>
+                                                                            <option value="7" >Surat Balasan</option>
+                                                                            <option value="4" >Surat Edaran</option>
+                                                                            <option value="2" >Surat Keputusan</option>
+                                                                            <option value="6" >Surat Pemberitahuan</option>
+                                                                            <option value="5" >Surat Permohonan</option>
+                                                                            <option value="3" >Surat Tugas</option>
+                                                                            <option value="1" >Surat Undangan</option>
+                                                                    </select>
+                            </div>
+                            <div class="field">
+                                <label for="nomor_surat">Nomor Surat *</label>
+                                <input type="text" id="nomor_surat" name="nomor_surat" placeholder="005/UND/XII/2026" value="" required>
+                            </div>
+                        </div>
+
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="pengirim">Nama Pengirim / Instansi *</label>
+                                <input type="text" id="pengirim" name="pengirim" placeholder="Nama pengirim atau instansi" value="" required>
+                            </div>
+                            <div class="field">
+                                <label for="unit_id">Unit / Tujuan Penerima *</label>
+                                <select id="unit_id" name="unit_id" required>
+                                    <option value="">Pilih unit penerima</option>
+                                                                            <option value="5" >Bagian Akademik</option>
+                                                                            <option value="4" >Bagian Kepegawaian</option>
+                                                                            <option value="3" >Bagian Keuangan</option>
+                                                                            <option value="2" >Pimpinan</option>
+                                                                            <option value="1" >Sekretariat</option>
+                                                                    </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="perihal">Perihal Surat *</label>
+                            <input type="text" id="perihal" name="perihal" maxlength="200" placeholder="Tuliskan subjek utama surat" value="" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="isi_ringkas">Isi Ringkas / Keterangan</label>
+                            <textarea id="isi_ringkas" name="isi_ringkas" rows="4" placeholder="Tuliskan ringkasan isi surat atau catatan untuk penerima"></textarea>
+                        </div>
+
+                        <label class="dropzone" id="dropzone" for="dokumen">
+                            <span class="dz-icon">↑</span>
+                            <span class="dz-title" id="dzTitle">Klik untuk memilih atau tarik dokumen ke sini</span>
+                            <span class="dz-hint">PDF, DOCX, atau JPG. Maksimal 10MB</span>
+                            <input type="file" id="dokumen" name="dokumen" accept=".pdf,.docx,.jpg,.jpeg" hidden>
+                        </label>
+
+                        <div class="form-actions">
+                            <button type="reset" class="btn btn-outline" id="btnReset">Reset Form</button>
+                            <button type="submit" class="btn btn-primary">Kirim &amp; Simpan Surat <span>→</span></button>
+                        </div>
+                    </form>
+                </div>
+
+                <aside class="guide-card">
+                    <span class="guide-label">PANDUAN SINGKAT</span>
+                    <h3 class="guide-title">Pastikan data sudah benar sebelum dikirim.</h3>
+                    <ol class="guide-steps">
+                        <li><span class="num">1</span><div><strong>Periksa nomor surat</strong><small>Sesuai format agenda instansi.</small></div></li>
+                        <li><span class="num">2</span><div><strong>Pilih unit penerima</strong><small>Agar surat bisa langsung diteruskan.</small></div></li>
+                        <li><span class="num">3</span><div><strong>Lampirkan dokumen</strong><small>Gunakan hasil scan yang jelas.</small></div></li>
+                    </ol>
+                    <div class="agenda-box">
+                        <small>Nomor agenda otomatis</small>
+                        <strong>AGD-2026-001-SM</strong>
+                        <small>Dibuat otomatis setelah surat disimpan.</small>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= KODE BAGIAN FOOTER ================= -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-copyright">© 2026 Sistem Informasi Pengelolaan Surat Masuk dan Surat Keluar &mdash; Anida Shafwah An Nazhifah (0110226181)</div>
+            <nav class="footer-links">
+                <a href="#">Bantuan</a>
+                <a href="#">Panduan</a>
+                <a href="#">Kontak</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="../navigation.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Versi HTML statis: kalau dibuka tanpa PHP, form hanya menampilkan simulasi berhasil.
+        (function () {
+            if (location.protocol !== 'file:') return;
+            document.getElementById('formSuratEl').addEventListener('submit', function (e) {
+                if (e.defaultPrevented) return;
+                e.preventDefault();
+                alert('Surat berhasil diajukan dan disimpan. (simulasi, jalankan lewat PHP untuk menyimpan data)');
+            });
+        })();
+    </script>
+</body>
+</html>

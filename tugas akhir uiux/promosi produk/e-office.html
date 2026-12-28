@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Office Dasar - Layanan SIMAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { darkMode: "class" };</script>
+    <script src="../theme.js"></script>
+    <link rel="stylesheet" href="../tailwind-theme.css">
+    <link rel="stylesheet" href="e-office.css">
+</head>
+<body>
+
+    <!-- ================= KODE BAGIAN HEADER ================= -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="12" width="4" height="8" rx="1" fill="white"/>
+                        <rect x="10" y="7" width="4" height="13" rx="1" fill="white"/>
+                        <rect x="17" y="3" width="4" height="17" rx="1" fill="white"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">SIMAS</span>
+                    <span class="tagline">Sistem Informasi Manajemen Surat</span>
+                </div>
+            </a>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Beranda</a>
+                <a href="index.html#layanan" class="nav-link active">Layanan</a>
+                <a href="#" class="nav-link">Form Surat</a>
+                <a href="../carousel/index.html" class="nav-link">Carousel</a>
+                <a href="#" class="nav-link">Login</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- ================= KODE BAGIAN DETAIL LAYANAN ================= -->
+    <section class="detail-page-section">
+        <div class="container">
+            <a href="index.html" class="back-link">← Kembali ke Beranda</a>
+
+            <div class="detail-header">
+                <span class="section-badge">LAYANAN 01 • UNTUK UNIT KERJA</span>
+                <h1 class="hero-title">E-Office Dasar</h1>
+                <p class="hero-subtitle">
+                    Sistem pencatatan dan tata kelola surat menyurat harian yang dirancang ringan, cepat, dan mudah digunakan oleh sekretariat maupun unit kerja skala kecil hingga menengah.
+                </p>
+            </div>
+
+            <div class="detail-grid">
+                <!-- Fitur Utama -->
+                <div class="detail-card">
+                    <h3>Fitur Utama Modul</h3>
+                    <ul class="feature-list">
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span>Penomoran surat keluar otomatis sesuai kode klasifikasi instansi</span>
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span>Buku agenda digital surat masuk & keluar terintegrasi</span>
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span>Lembar disposisi internal sederhana dan pelacakan status</span>
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span>Ekspor laporan bulanan & tahunan ke format Excel/PDF</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Spesifikasi Paket -->
+                <div class="detail-card highlight-card">
+                    <span class="card-tag">PAKET STANDAR</span>
+                    <h3>Spesifikasi & Kapasitas</h3>
+                    <p class="detail-desc">Cocok untuk bagian administrasi, sekolah, program studi, atau kantor cabang.</p>
+                    <div class="spec-list">
+                        <div class="spec-item">
+                            <span>Kapasitas Pengguna</span>
+                            <strong>Hingga 25 Akun</strong>
+                        </div>
+                        <div class="spec-item">
+                            <span>Penyimpanan Cloud</span>
+                            <strong>50 GB Dokumen</strong>
+                        </div>
+                        <div class="spec-item">
+                            <span>Dukungan Teknis</span>
+                            <strong>Jam Kerja (8x5)</strong>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary btn-full">Konsultasi Implementasi</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= KODE BAGIAN FOOTER ================= -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-copyright">
+                © 2026 Sistem Informasi Manajemen Surat
+            </div>
+            <nav class="footer-links">
+                <a href="#">Bantuan</a>
+                <a href="#">Panduan</a>
+                <a href="#">Kontak</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+    </script>
+    <script src="../navigation.js"></script>
+</body>
+</html>

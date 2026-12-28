@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#eef4ff"/>
+  <rect x="42" y="36" width="876" height="528" rx="18" fill="#fff" stroke="#d8e4f5"/>
+  <rect x="42" y="36" width="876" height="48" rx="18" fill="#f8fafc"/>
+  <rect x="42" y="72" width="876" height="12" fill="#f8fafc"/>
+  <circle cx="68" cy="60" r="6" fill="#cbd5e1"/><circle cx="88" cy="60" r="6" fill="#cbd5e1"/><circle cx="108" cy="60" r="6" fill="#cbd5e1"/>
+  <rect x="42" y="84" width="170" height="480" rx="0" fill="#2563eb"/>
+  <rect x="68" y="112" width="118" height="40" rx="8" fill="#fff"/>
+  <text x="127" y="137" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#2563eb">SIMAS</text>
+  <g fill="#dbeafe">
+    <rect x="72" y="182" width="108" height="10" rx="5"/><rect x="72" y="222" width="108" height="10" rx="5"/>
+    <rect x="72" y="262" width="108" height="10" rx="5"/><rect x="72" y="302" width="108" height="10" rx="5"/>
+  </g>
+  <text x="238" y="126" font-family="Arial" font-size="14" fill="#64748b">Selamat pagi,</text>
+  <text x="238" y="154" font-family="Arial" font-size="22" font-weight="700" fill="#0f172a">Admin Persuratan</text>
+  <g>
+    <rect x="238" y="178" width="198" height="112" rx="12" fill="#fff" stroke="#dfe7f1"/>
+    <text x="258" y="208" font-family="Arial" font-size="12" fill="#64748b">Surat Masuk</text>
+    <text x="258" y="258" font-family="Arial" font-size="34" font-weight="700" fill="#2563eb">128</text>
+    <rect x="454" y="178" width="198" height="112" rx="12" fill="#fff" stroke="#dfe7f1"/>
+    <text x="474" y="208" font-family="Arial" font-size="12" fill="#64748b">Perlu Disposisi</text>
+    <text x="474" y="258" font-family="Arial" font-size="34" font-weight="700" fill="#2563eb">24</text>
+    <rect x="670" y="178" width="198" height="112" rx="12" fill="#fff" stroke="#dfe7f1"/>
+    <text x="690" y="208" font-family="Arial" font-size="12" fill="#64748b">Surat Selesai</text>
+    <text x="690" y="258" font-family="Arial" font-size="34" font-weight="700" fill="#2563eb">92</text>
+  </g>
+  <rect x="238" y="318" width="410" height="210" rx="12" fill="#fff" stroke="#dfe7f1"/>
+  <text x="258" y="350" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Aktivitas Surat</text>
+  <g fill="#2563eb">
+    <rect x="276" y="454" width="38" height="46" rx="5"/><rect x="326" y="420" width="38" height="80" rx="5"/>
+    <rect x="376" y="438" width="38" height="62" rx="5"/><rect x="426" y="388" width="38" height="112" rx="5"/>
+    <rect x="476" y="404" width="38" height="96" rx="5"/><rect x="526" y="374" width="38" height="126" rx="5"/>
+  </g>
+  <rect x="670" y="318" width="198" height="210" rx="12" fill="#fff" stroke="#dfe7f1"/>
+  <text x="690" y="350" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Aktivitas Terbaru</text>
+  <g fill="#60a5fa">
+    <circle cx="696" cy="390" r="5"/><circle cx="696" cy="430" r="5"/><circle cx="696" cy="470" r="5"/>
+  </g>
+  <g font-family="Arial" font-size="10" fill="#64748b">
+    <text x="710" y="394">Surat masuk baru</text><text x="710" y="434">Disposisi diteruskan</text><text x="710" y="474">Dokumen ditandatangani</text>
+  </g>
+</svg>

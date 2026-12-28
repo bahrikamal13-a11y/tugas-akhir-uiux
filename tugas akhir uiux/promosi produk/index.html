@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMAS - Sistem Informasi Manajemen Surat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { darkMode: "class" };</script>
+    <script src="../theme.js"></script>
+    <link rel="stylesheet" href="../tailwind-theme.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- ================= KODE BAGIAN HEADER ================= -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="12" width="4" height="8" rx="1" fill="white"/>
+                        <rect x="10" y="7" width="4" height="13" rx="1" fill="white"/>
+                        <rect x="17" y="3" width="4" height="17" rx="1" fill="white"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">SIMAS</span>
+                    <span class="tagline">Sistem Informasi Manajemen Surat</span>
+                </div>
+            </a>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Beranda</a>
+                <a href="#layanan" class="nav-link active">Layanan</a>
+                <a href="#" class="nav-link">Form Surat</a>
+                <a href="../carousel/index.html" class="nav-link">Carousel</a>
+                <a href="#" class="nav-link">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= KODE BAGIAN BODY (HERO, LAYANAN UNGGULAN & 3 POIN) ================= -->
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <span class="section-badge">SOLUSI END-TO-END</span>
+                <h1 class="hero-title">Promosi Produk & Layanan SIMAS</h1>
+                <p class="hero-subtitle">
+                    Modul unggulan, panduan interaktif, dan paket layanan untuk mempercepat transformasi digital instansi.
+                </p>
+            </div>
+        </section>
+
+        <section class="featured-section">
+            <div class="container">
+                <div class="featured-grid">
+                    <div class="demo-card">
+                        <div class="demo-image-wrapper">
+                            <img src="simas-dashboard.svg" alt="Tampilan dashboard aplikasi SIMAS" class="demo-img">
+                            <div class="demo-caption">Tampilan Aplikasi SIMAS</div>
+                        </div>
+                    </div>
+
+                    <div class="featured-content">
+                        <span class="section-badge">LAYANAN UNGGULAN</span>
+                        <h2 class="featured-title">Transformasi persuratan tanpa kertas</h2>
+                        <p class="featured-desc">
+                            Solusi lengkap untuk instansi pemerintahan, kampus, dan perusahaan.
+                        </p>
+                        <ul class="feature-list">
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span>Template otomatis sesuai Tata Naskah Dinas</span>
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span>Notifikasi real-time untuk setiap disposisi</span>
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span>Cloud storage dan QR verifikasi dokumen</span>
+                            </li>
+                        </ul>
+                        <div class="featured-actions">
+                            <a href="#" class="btn btn-primary">Ajukan form</a>
+                            <a href="brosur-simas.pdf" class="btn btn-link" download="Brosur-SIMAS.pdf">
+                                Unduh Brosur 
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <polyline points="19 12 12 19 5 12"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="layanan">
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="card-number">01</div>
+                        <span class="card-tag">UNTUK UNIT KERJA</span>
+                        <h3 class="card-title">E-Office Dasar</h3>
+                        <p class="card-text">
+                            Manajemen surat masuk, keluar, dan agenda harian untuk unit skala kecil hingga menengah.
+                        </p>
+                        <a href="e-office.html" class="card-link">
+                            Detail layanan <span class="arrow">→</span>
+                        </a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="card-number">02</div>
+                        <span class="card-tag tag-popular">PALING POPULER</span>
+                        <h3 class="card-title">Enterprise & TTE</h3>
+                        <p class="card-text">
+                            Alur disposisi multi-level dengan tanda tangan elektronik tersertifikasi dan terenkripsi.
+                        </p>
+                        <a href="enterprise.html" class="card-link">
+                            Pilih paket <span class="arrow">→</span>
+                        </a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="card-number">03</div>
+                        <span class="card-tag">LAYANAN TERKELOLA</span>
+                        <h3 class="card-title">Digitalisasi Arsip</h3>
+                        <p class="card-text">
+                            Pemindaian OCR dan pengindeksan otomatis ke database arsip terpusat.
+                        </p>
+                        <a href="arsip.html" class="card-link">
+                            Detail layanan <span class="arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= KODE BAGIAN FOOTER ================= -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-copyright">
+                © 2026 Sistem Informasi Manajemen Surat
+            </div>
+            <nav class="footer-links">
+                <a href="#">Bantuan</a>
+                <a href="#">Panduan</a>
+                <a href="#">Kontak</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+    </script>
+    <script src="../navigation.js"></script>
+</body>
+</html>
