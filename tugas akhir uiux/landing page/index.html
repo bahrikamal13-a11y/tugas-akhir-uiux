@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIMAS - Sistem Informasi Manajemen Surat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>tailwind.config = { darkMode: "class" };</script>
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../tailwind-theme.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#beranda" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <span class="bar b1"></span>
+          <span class="bar b2"></span>
+          <span class="bar b3"></span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">SIMAS</span>
+          <span class="brand-tagline">Sistem Informasi Manajemen Surat</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#form-surat">Form Surat</a>
+        <a href="#carousel">Carousel</a>
+        <a href="#login">Login</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="beranda">
+    <section class="hero">
+      <div class="container hero-grid">
+        <!-- Left Content -->
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>PLATFORM SIMAS TERPADU</span>
+          </div>
+
+          <h1 class="hero-title">
+            Persuratan lebih cepat.<br />
+            Keputusan lebih tepat.
+          </h1>
+
+          <p class="hero-subtitle">
+            Kelola surat masuk, surat keluar, dan disposisi dalam satu ruang kerja digital yang aman, transparan, dan mudah digunakan.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portal" class="btn btn-primary btn-lg">
+              Akses Portal Surat <span class="arrow">&rarr;</span>
+            </a>
+            <a href="#layanan" class="btn btn-outline btn-lg">
+              Lihat Layanan
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-value">15.000+</div>
+              <div class="stat-label">Surat diproses</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-value">99,9%</div>
+              <div class="stat-label">Keamanan arsip</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-value">&lt; 2 menit</div>
+              <div class="stat-label">Waktu disposisi</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Mockup -->
+        <div class="hero-visual">
+          <!-- Decorative Background Circles -->
+          <div class="bg-circle circle-top-right"></div>
+          <div class="bg-circle circle-bottom-left"></div>
+
+          <!-- Floating Dashboard Card -->
+          <div class="dashboard-mockup">
+            <div class="mockup-topbar">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="window-url">simas.instansi.go.id/dashboard</div>
+            </div>
+
+            <div class="mockup-body">
+              <!-- Sidebar -->
+              <aside class="mockup-sidebar">
+                <div class="sidebar-badge">SM</div>
+                <div class="sidebar-line active"></div>
+                <div class="sidebar-line"></div>
+                <div class="sidebar-line"></div>
+                <div class="sidebar-line"></div>
+                <div class="sidebar-line"></div>
+              </aside>
+
+              <!-- Main Content -->
+              <div class="mockup-main">
+                <div class="mockup-greeting">
+                  <span class="greeting-sub">Selamat pagi,</span>
+                  <span class="greeting-title">Admin Persuratan</span>
+                </div>
+
+                <!-- Summary Cards -->
+                <div class="mockup-cards">
+                  <div class="mini-card">
+                    <span class="mini-label">Surat Masuk</span>
+                    <span class="mini-value">128</span>
+                    <span class="mini-meta">+12%</span>
+                  </div>
+                  <div class="mini-card">
+                    <span class="mini-label">Perlu Disposisi</span>
+                    <span class="mini-value">24</span>
+                    <span class="mini-meta">Hari ini</span>
+                  </div>
+                  <div class="mini-card">
+                    <span class="mini-label">Selesai</span>
+                    <span class="mini-value">92</span>
+                    <span class="mini-meta">72%</span>
+                  </div>
+                </div>
+
+                <!-- Bottom Row -->
+                <div class="mockup-bottom">
+                  <div class="mini-panel chart-panel">
+                    <span class="panel-title">Aktivitas Surat</span>
+                    <div class="bar-chart">
+                      <div class="chart-bar" style="height: 36%;"></div>
+                      <div class="chart-bar" style="height: 62%;"></div>
+                      <div class="chart-bar" style="height: 48%;"></div>
+                      <div class="chart-bar muted" style="height: 76%;"></div>
+                      <div class="chart-bar" style="height: 55%;"></div>
+                      <div class="chart-bar" style="height: 68%;"></div>
+                      <div class="chart-bar" style="height: 82%;"></div>
+                    </div>
+                  </div>
+
+                  <div class="mini-panel activity-panel">
+                    <span class="panel-title">Aktivitas Terbaru</span>
+                    <ul class="activity-list">
+                      <li>Surat masuk baru</li>
+                      <li>Disposisi diteruskan</li>
+                      <li>Dokumen ditandatangani</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Badge Top Right -->
+          <div class="floating-badge badge-top">
+            <div class="badge-icon">24</div>
+            <div class="badge-text">
+              <strong>Surat perlu ditinjau</strong>
+              <span>Agenda hari ini</span>
+            </div>
+          </div>
+
+          <!-- Floating Badge Bottom Left -->
+          <div class="floating-badge badge-bottom">
+            <div class="badge-icon">&#10003;</div>
+            <div class="badge-text">
+              <strong>Disposisi selesai</strong>
+              <span>Baru saja</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="layanan" class="features">
+      <div class="container">
+        <div class="features-grid">
+          <article class="feature-item">
+            <div class="feature-num">01</div>
+            <div class="feature-body">
+              <h3>Registrasi Otomatis</h3>
+              <p>Penomoran agenda tercatat sistematis tanpa duplikasi data.</p>
+              <a href="#form-surat" class="feature-link">Pelajari fitur</a>
+            </div>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-num">02</div>
+            <div class="feature-body">
+              <h3>Tracking Real-Time</h3>
+              <p>Pantau tindak lanjut dan posisi surat kapan saja.</p>
+              <a href="#galeri" class="feature-link">Pelajari fitur</a>
+            </div>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-num">03</div>
+            <div class="feature-body">
+              <h3>Arsip &amp; TTE</h3>
+              <p>Validasi QR dan temukan arsip dalam hitungan detik.</p>
+              <a href="#login" class="feature-link">Pelajari fitur</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="copyright">&copy; 2026 Sistem Informasi Manajemen Surat</p>
+      <div class="footer-links">
+        <a href="#bantuan">Bantuan</a>
+        <a href="#panduan">Panduan</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../navigation.js"></script>
+</body>
+</html>

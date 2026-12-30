@@ -1,0 +1,185 @@
+:root {
+    --theme-bg: #ffffff;
+    --theme-surface: #ffffff;
+    --theme-text: #0f172a;
+    --theme-muted: #64748b;
+    --theme-border: #e2e8f0;
+}
+
+html.dark {
+    --theme-bg: #0b1220;
+    --theme-surface: #111827;
+    --theme-text: #f8fafc;
+    --theme-muted: #cbd5e1;
+    --theme-border: #334155;
+}
+
+html.dark body {
+    background: var(--theme-bg) !important;
+    color: var(--theme-text) !important;
+}
+
+html.dark .navbar,
+html.dark .top,
+html.dark .main-header,
+html.dark .login-header,
+html.dark .featured-content,
+html.dark .demo-card,
+html.dark .service-card,
+html.dark .mini-card,
+html.dark .mini-panel,
+html.dark .dashboard-mockup,
+html.dark .floating-badge,
+html.dark .card,
+html.dark .slide-screen,
+html.dark .side,
+html.dark .tabs,
+html.dark .form-card,
+html.dark .guide-card,
+html.dark .login-card,
+html.dark .split-container,
+html.dark .foot,
+html.dark footer {
+    background: var(--theme-surface) !important;
+    border-color: var(--theme-border) !important;
+}
+
+html.dark .brand-name,
+html.dark .brand-title,
+html.dark .brand-text,
+html.dark .hero-title,
+html.dark .stat-value,
+html.dark .feature-title,
+html.dark .featured-title,
+html.dark .service-title,
+html.dark .greeting-title,
+html.dark .mini-value,
+html.dark .activity-list li,
+html.dark h1,
+html.dark h2,
+html.dark h3,
+html.dark .page-title,
+html.dark .section-title {
+    color: var(--theme-text) !important;
+}
+
+html.dark .brand-tagline,
+html.dark .tagline,
+html.dark .nav-link,
+html.dark .nav a,
+html.dark .hero-subtitle,
+html.dark .stat-label,
+html.dark .featured-desc,
+html.dark .service-desc,
+html.dark .section-desc,
+html.dark .mini-label,
+html.dark .panel-title,
+html.dark .footer-copy,
+html.dark .footer-copyright,
+html.dark .copyright,
+html.dark p,
+html.dark label {
+    color: var(--theme-muted) !important;
+}
+
+/* Kontras khusus navbar landing page dan halaman login */
+html.dark .navbar .nav-links a,
+html.dark .nav-links a {
+    color: #cbd5e1 !important;
+}
+
+html.dark .navbar .nav-links a:hover,
+html.dark .navbar .nav-links a.active,
+html.dark .nav-links a:hover,
+html.dark .nav-links a.active {
+    color: #60a5fa !important;
+}
+
+html.dark .navbar .brand-name,
+html.dark .navbar .brand-title,
+html.dark .nav-brand .brand-title {
+    color: #60a5fa !important;
+}
+
+html.dark .navbar .brand-tagline,
+html.dark .navbar .brand-subtitle,
+html.dark .nav-brand .brand-subtitle {
+    color: #cbd5e1 !important;
+}
+
+html.dark .right-panel,
+html.dark .login-wrapper {
+    background: var(--theme-surface) !important;
+}
+
+html.dark .login-wrapper h2 {
+    color: #f8fafc !important;
+}
+
+html.dark .login-desc,
+html.dark .login-wrapper .form-group label,
+html.dark .login-wrapper label,
+html.dark .register-prompt {
+    color: #cbd5e1 !important;
+}
+
+html.dark .login-wrapper .portal-label {
+    color: #60a5fa !important;
+}
+
+html.dark .border,
+html.dark input,
+html.dark textarea,
+html.dark select,
+html.dark .mini-card,
+html.dark .mini-panel,
+html.dark .demo-card,
+html.dark .service-card,
+html.dark .featured-content,
+html.dark .form-group,
+html.dark .guide-card {
+    border-color: var(--theme-border) !important;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+    background: #0f172a !important;
+    color: var(--theme-text) !important;
+}
+
+.theme-toggle {
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #334155;
+    padding: 8px 12px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.theme-toggle:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+html.dark .theme-toggle {
+    background: #172033;
+    border-color: #475569;
+    color: #f8fafc;
+}
+
+@media (max-width: 900px) {
+    .theme-toggle {
+        width: 100%;
+        margin-top: 4px;
+    }
+}

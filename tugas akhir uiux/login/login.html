@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login User - SIMAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { darkMode: "class" };</script>
+    <script src="../theme.js"></script>
+    <link rel="stylesheet" href="../tailwind-theme.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <div class="logo-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="6" y1="18" x2="6" y2="10"></line>
+                    <line x1="12" y1="18" x2="12" y2="6"></line>
+                    <line x1="18" y1="18" x2="18" y2="13"></line>
+                </svg>
+            </div>
+            <div class="brand-text">
+                <span class="brand-title">SIMAS</span>
+                <span class="brand-subtitle">Sistem Informasi Manajemen Surat</span>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#">Beranda</a>
+            <a href="#">Layanan</a>
+            <a href="#">Form Surat</a>
+            <a href="#">Carousel</a>
+            <a href="#" class="active">Login</a>
+        </nav>
+
+
+    </header>
+
+    <!-- MAIN CONTENT (SPLIT SCREEN) -->
+    <main class="split-container">
+
+        <!-- PANEL KIRI (BIRU GELAP) -->
+        <section class="left-panel">
+            <div class="left-brand">
+                <div class="logo-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="6" y1="18" x2="6" y2="10"></line>
+                        <line x1="12" y1="18" x2="12" y2="6"></line>
+                        <line x1="18" y1="18" x2="18" y2="13"></line>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title text-white">SIMAS</span>
+                    <span class="brand-subtitle text-light">Sistem Informasi Manajemen Surat</span>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-tagline">
+                    <span class="tagline-line"></span>
+                    <span>RUANG KERJA DIGITAL ANDA</span>
+                </div>
+                <h1>Selamat datang kembali di Portal SIMAS.</h1>
+                <p>Akses kotak masuk, lembar disposisi, dan arsip instansi dari satu portal yang terlindungi.</p>
+            </div>
+
+            <div class="security-card">
+                <div class="check-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </div>
+                <div class="security-text">
+                    <strong>Akses terlindungi &amp; terenkripsi</strong>
+                    <span>Hak akses berbasis peran dan riwayat aktivitas lengkap.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PANEL KANAN (FORM LOGIN) -->
+        <section class="right-panel">
+            <div class="login-wrapper">
+                <span class="portal-label">PORTAL PENGGUNA</span>
+                <h2>Login User</h2>
+                <p class="login-desc">Masukkan kredensial akun Anda untuk melanjutkan.</p>
+
+                <form action="../backend/login.php" method="POST" class="login-form">
+                    <div class="form-group">
+                        <label for="username">Username / Email / NIP</label>
+                        <input type="text" id="username" name="username" placeholder="nama@instansi.go.id" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Kata Sandi</label>
+                        <div class="password-input-wrapper">
+                            <input type="password" id="password" name="password" placeholder="Masukkan kata sandi" required>
+                            <button type="button" class="toggle-password" onclick="togglePassword()">Lihat</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="role">Pilih Hak Akses</label>
+                        <div class="select-wrapper">
+                            <select id="role" name="role">
+                                <option value="user">User / Staff Administrasi</option>
+                                <option value="admin">Administrator</option>
+                                <option value="pimpinan">Pimpinan / Kepala Instansi</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox">
+                            <span>Ingat saya</span>
+                        </label>
+                        <a href="#" class="forgot-link">Lupa password?</a>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        Masuk Sekarang &rarr;
+                    </button>
+
+                    <div class="divider">
+                        <span>atau</span>
+                    </div>
+
+                    <button type="button" class="btn-sso">
+                        <svg width="18" height="18" viewBox="0 0 24 24">
+                            <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                            <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+                        </svg>
+                        <span>Masuk dengan Akun SSO Instansi</span>
+                    </button>
+
+                    <p class="register-prompt">
+                        Belum memiliki akun? <a href="#">Hubungi Administrator</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-left">
+            &copy; 2026 Sistem Informasi Manajemen Surat
+        </div>
+        <div class="footer-right">
+            <a href="#">Bantuan</a>
+            <a href="#">Panduan</a>
+            <a href="#">Kontak</a>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const message = new URLSearchParams(location.search).get('error');
+            if (message) alert(message);
+        })();
+    </script>
+    <script src="../navigation.js"></script>
+    <script>
+        function togglePassword() {
+            const passwordInput = document.getElementById('password');
+            const toggleBtn = document.querySelector('.toggle-password');
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleBtn.textContent = 'Tutup';
+            } else {
+                passwordInput.type = 'password';
+                toggleBtn.textContent = 'Lihat';
+            }
+        }
+    </script>
+</body>
+</html>
