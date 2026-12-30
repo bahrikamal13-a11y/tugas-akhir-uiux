@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 session_start();
 
-const DB_HOST = '127.0.0.1';
-const DB_NAME = 'simas';
-const DB_USER = 'root';
-const DB_PASS = '';
+const DB_HOST = 'sql300.infinityfree.com';
+const DB_NAME = 'if0_43805940_simas';
+const DB_USER = 'if0_43805940';
+const DB_PASS = 'kel4uiux';
 
 function db(): PDO
 {
